@@ -1,0 +1,96 @@
+{
+  "date": "2026-12-08",
+  "restaurant": "멀티캠퍼스",
+  "mealTime": "점심",
+  "meals": [
+    {
+      "name": "비빔밥",
+      "courseName": "A:한식",
+      "setName": "비빔밥&잡채",
+      "photoUrl": "https://img-welmenu.welstory.com/data/manager/recipe/E110/20261208/s20240229110458.png",
+      "nutrition": [
+        {
+          "name": "비빔밥",
+          "isMain": true,
+          "calorie": 630,
+          "carbohydrate": 115,
+          "sugar": 15,
+          "fiber": 3,
+          "fat": 10,
+          "protein": 23
+        },
+        {
+          "name": "보리밥",
+          "isMain": false,
+          "calorie": 397,
+          "carbohydrate": 91,
+          "sugar": 0,
+          "fiber": 1,
+          "fat": 0,
+          "protein": 8
+        },
+        {
+          "name": "근대된장국",
+          "isMain": false,
+          "calorie": 38,
+          "carbohydrate": 4,
+          "sugar": 1,
+          "fiber": 2,
+          "fat": 2,
+          "protein": 3
+        },
+        {
+          "name": "고구마크로켓",
+          "isMain": false,
+          "calorie": 289,
+          "carbohydrate": 37,
+          "sugar": 10,
+          "fiber": 1,
+          "fat": 14,
+          "protein": 3
+        },
+        {
+          "name": "잡채",
+          "isMain": false,
+          "calorie": 225,
+          "carbohydrate": 39,
+          "sugar": 6,
+          "fiber": 1,
+          "fat": 6,
+          "protein": 4
+        },
+        {
+          "name": "쥐어채볶음",
+          "isMain": false,
+          "calorie": 126,
+          "carbohydrate": 13,
+          "sugar": 4,
+          "fiber": 0,
+          "fat": 3,
+          "protein": 11
+        },
+        {
+          "name": "배추김치",
+          "isMain": false,
+          "calorie": 21,
+          "carbohydrate": 3,
+          "sugar": 2,
+          "fiber": 2,
+          "fat": 1,
+          "protein": 1
+        },
+        {
+          "name": "매실차",
+          "isMain": false,
+          "calorie": 69,
+          "carbohydrate": 17,
+          "sugar": 15,
+          "fiber": 0,
+          "fat": 0,
+          "protein": 0
+        }
+      ]
+    }
+  ],
+  "updatedAt": "2026-11-29T01:44:15.551Z"
+}
