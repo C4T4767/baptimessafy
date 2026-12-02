@@ -1,0 +1,106 @@
+{
+  "date": "2026-12-11",
+  "restaurant": "멀티캠퍼스",
+  "mealTime": "점심",
+  "meals": [
+    {
+      "name": "수제오므라이스",
+      "courseName": "A:한식",
+      "setName": "수제오므라이스&세블락소시지구이",
+      "photoUrl": "https://img-welmenu.welstory.com/data/manager/recipe/E110/20261211/s20241003104726.png",
+      "nutrition": [
+        {
+          "name": "수제오므라이스",
+          "isMain": true,
+          "calorie": 280,
+          "carbohydrate": 26,
+          "sugar": 8,
+          "fiber": 2,
+          "fat": 11,
+          "protein": 17
+        },
+        {
+          "name": "&세블락소시지구이",
+          "isMain": false,
+          "calorie": 254,
+          "carbohydrate": 10,
+          "sugar": 1,
+          "fiber": 0,
+          "fat": 17,
+          "protein": 15
+        },
+        {
+          "name": "가다랭이국",
+          "isMain": false,
+          "calorie": 9,
+          "carbohydrate": 2,
+          "sugar": 1,
+          "fiber": 1,
+          "fat": 0,
+          "protein": 1
+        },
+        {
+          "name": "버섯탕수",
+          "isMain": false,
+          "calorie": 303,
+          "carbohydrate": 68,
+          "sugar": 22,
+          "fiber": 1,
+          "fat": 3,
+          "protein": 5
+        },
+        {
+          "name": "쫄면채소무침",
+          "isMain": false,
+          "calorie": 326,
+          "carbohydrate": 67,
+          "sugar": 13,
+          "fiber": 3,
+          "fat": 3,
+          "protein": 9
+        },
+        {
+          "name": "양배추샐러드",
+          "isMain": false,
+          "calorie": 11,
+          "carbohydrate": 3,
+          "sugar": 1,
+          "fiber": 1,
+          "fat": 0,
+          "protein": 1
+        },
+        {
+          "name": "드레싱",
+          "isMain": false,
+          "calorie": 35,
+          "carbohydrate": 3,
+          "sugar": 2,
+          "fiber": 0,
+          "fat": 3,
+          "protein": 0
+        },
+        {
+          "name": "배추김치",
+          "isMain": false,
+          "calorie": 21,
+          "carbohydrate": 3,
+          "sugar": 2,
+          "fiber": 2,
+          "fat": 1,
+          "protein": 1
+        },
+        {
+          "name": "아이스티(복숭아)",
+          "isMain": false,
+          "calorie": 53,
+          "carbohydrate": 13,
+          "sugar": 13,
+          "fiber": 0,
+          "fat": 0,
+          "protein": 0
+        }
+      ]
+    }
+  ],
+  "updatedAt": "2026-12-02T16:28:23.570Z"
+}
