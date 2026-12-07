@@ -1,0 +1,174 @@
+{
+  "date": "2026-12-16",
+  "restaurant": "멀티캠퍼스",
+  "mealTime": "점심",
+  "meals": [
+    {
+      "name": "눈꽃치즈제육덮밥",
+      "courseName": "A:한식",
+      "setName": "눈꽃치즈제육덮밥&호박채치자전",
+      "photoUrl": "https://img-welmenu.welstory.com/data/manager/recipe/E110/20261216/s20260821101022.jpg",
+      "nutrition": [
+        {
+          "name": "눈꽃치즈제육덮밥",
+          "isMain": true,
+          "calorie": 694,
+          "carbohydrate": 119,
+          "sugar": 11,
+          "fiber": 2,
+          "fat": 15,
+          "protein": 23
+        },
+        {
+          "name": "아욱된장국",
+          "isMain": false,
+          "calorie": 41,
+          "carbohydrate": 4,
+          "sugar": 1,
+          "fiber": 1,
+          "fat": 1,
+          "protein": 4
+        },
+        {
+          "name": "호박채치자전",
+          "isMain": false,
+          "calorie": 219,
+          "carbohydrate": 44,
+          "sugar": 0,
+          "fiber": 3,
+          "fat": 3,
+          "protein": 6
+        },
+        {
+          "name": "일식양배추샐러드",
+          "isMain": false,
+          "calorie": 11,
+          "carbohydrate": 3,
+          "sugar": 1,
+          "fiber": 1,
+          "fat": 0,
+          "protein": 1
+        },
+        {
+          "name": "오이지무침",
+          "isMain": false,
+          "calorie": 18,
+          "carbohydrate": 3,
+          "sugar": 2,
+          "fiber": 0,
+          "fat": 0,
+          "protein": 1
+        },
+        {
+          "name": "배추김치",
+          "isMain": false,
+          "calorie": 21,
+          "carbohydrate": 3,
+          "sugar": 2,
+          "fiber": 2,
+          "fat": 1,
+          "protein": 1
+        },
+        {
+          "name": "아이스티(복숭아맛)",
+          "isMain": false,
+          "calorie": 53,
+          "carbohydrate": 13,
+          "sugar": 13,
+          "fiber": 0,
+          "fat": 0,
+          "protein": 0
+        }
+      ]
+    },
+    {
+      "name": "날치알크림소스스파게티",
+      "courseName": "B:일품",
+      "setName": "날치알크림소스스파게티&감자튀김(해쉬브라운)",
+      "photoUrl": "https://img-welmenu.welstory.com/data/manager/recipe/main/100026/1412.png",
+      "nutrition": [
+        {
+          "name": "날치알크림소스스파게티",
+          "isMain": true,
+          "calorie": 842,
+          "carbohydrate": 104,
+          "sugar": 12,
+          "fiber": 3,
+          "fat": 36,
+          "protein": 28
+        },
+        {
+          "name": "모닝빵&딸기잼&버터",
+          "isMain": false,
+          "calorie": 208,
+          "carbohydrate": 18,
+          "sugar": 6,
+          "fiber": 0,
+          "fat": 14,
+          "protein": 2
+        },
+        {
+          "name": "제로탄산",
+          "isMain": false,
+          "calorie": 0,
+          "carbohydrate": 0,
+          "sugar": 0,
+          "fiber": 0,
+          "fat": 0,
+          "protein": 0
+        },
+        {
+          "name": "감자튀김(해쉬브라운)",
+          "isMain": false,
+          "calorie": 269,
+          "carbohydrate": 2,
+          "sugar": 0,
+          "fiber": 2,
+          "fat": 29,
+          "protein": 0
+        },
+        {
+          "name": "무비트피클",
+          "isMain": false,
+          "calorie": 39,
+          "carbohydrate": 10,
+          "sugar": 7,
+          "fiber": 0,
+          "fat": 0,
+          "protein": 0
+        },
+        {
+          "name": "양배추샐러드",
+          "isMain": false,
+          "calorie": 11,
+          "carbohydrate": 3,
+          "sugar": 1,
+          "fiber": 1,
+          "fat": 0,
+          "protein": 1
+        },
+        {
+          "name": "드레싱",
+          "isMain": false,
+          "calorie": 35,
+          "carbohydrate": 3,
+          "sugar": 2,
+          "fiber": 0,
+          "fat": 3,
+          "protein": 0
+        },
+        {
+          "name": "아이스티(복숭아맛)",
+          "isMain": false,
+          "calorie": 53,
+          "carbohydrate": 13,
+          "sugar": 13,
+          "fiber": 0,
+          "fat": 0,
+          "protein": 0
+        }
+      ]
+    }
+  ],
+  "updatedAt": "2026-12-07T02:08:40.579Z"
+}

@@ -2,6 +2,105 @@
   "date": "2026-12-15",
   "restaurant": "멀티캠퍼스",
   "mealTime": "점심",
-  "meals": [],
-  "updatedAt": "2026-12-06T01:57:09.016Z"
+  "meals": [
+    {
+      "name": "미미옥양지쌀국수",
+      "courseName": "A:한식",
+      "setName": "미미옥양지쌀국수&미니파인애플볶음밥",
+      "photoUrl": "https://img-welmenu.welstory.com/data/manager/recipe/E110/20261215/s20240823123810.png",
+      "nutrition": [
+        {
+          "name": "미미옥양지쌀국수",
+          "isMain": true,
+          "calorie": 911,
+          "carbohydrate": 123,
+          "sugar": 17,
+          "fiber": 0,
+          "fat": 36,
+          "protein": 24
+        },
+        {
+          "name": "미니파인애플볶음밥",
+          "isMain": false,
+          "calorie": 455,
+          "carbohydrate": 87,
+          "sugar": 2,
+          "fiber": 2,
+          "fat": 9,
+          "protein": 8
+        },
+        {
+          "name": "달콤팥춘권",
+          "isMain": false,
+          "calorie": 140,
+          "carbohydrate": 27,
+          "sugar": 10,
+          "fiber": 0,
+          "fat": 2,
+          "protein": 3
+        },
+        {
+          "name": "링스새우칩",
+          "isMain": false,
+          "calorie": 41,
+          "carbohydrate": 5,
+          "sugar": 0,
+          "fiber": 0,
+          "fat": 2,
+          "protein": 0
+        },
+        {
+          "name": "샐러드",
+          "isMain": false,
+          "calorie": 13,
+          "carbohydrate": 3,
+          "sugar": 1,
+          "fiber": 1,
+          "fat": 0,
+          "protein": 1
+        },
+        {
+          "name": "드레싱",
+          "isMain": false,
+          "calorie": 54,
+          "carbohydrate": 3,
+          "sugar": 2,
+          "fiber": 0,
+          "fat": 5,
+          "protein": 0
+        },
+        {
+          "name": "단무지",
+          "isMain": false,
+          "calorie": 5,
+          "carbohydrate": 1,
+          "sugar": 0,
+          "fiber": 1,
+          "fat": 0,
+          "protein": 0
+        },
+        {
+          "name": "복분차자",
+          "isMain": false,
+          "calorie": 150,
+          "carbohydrate": 38,
+          "sugar": 26,
+          "fiber": 0,
+          "fat": 0,
+          "protein": 0
+        },
+        {
+          "name": "호빵",
+          "isMain": false,
+          "calorie": 248,
+          "carbohydrate": 53,
+          "sugar": 23,
+          "fiber": 0,
+          "fat": 1,
+          "protein": 6
+        }
+      ]
+    }
+  ],
+  "updatedAt": "2026-12-07T02:08:40.039Z"
 }

@@ -2,6 +2,95 @@
   "date": "2026-12-14",
   "restaurant": "멀티캠퍼스",
   "mealTime": "점심",
-  "meals": [],
-  "updatedAt": "2026-12-06T01:57:08.769Z"
+  "meals": [
+    {
+      "name": "짬뽕순두부찌개(뚝)",
+      "courseName": "A:한식",
+      "setName": "짬뽕순두부찌개(뚝)&참나물채소전",
+      "photoUrl": "https://img-welmenu.welstory.com/data/manager/recipe/E110/20261214/s20250804053933.png",
+      "nutrition": [
+        {
+          "name": "짬뽕순두부찌개(뚝)",
+          "isMain": true,
+          "calorie": 692,
+          "carbohydrate": 85,
+          "sugar": 9,
+          "fiber": 11,
+          "fat": 26,
+          "protein": 34
+        },
+        {
+          "name": "차조밥",
+          "isMain": false,
+          "calorie": 381,
+          "carbohydrate": 87,
+          "sugar": 0,
+          "fiber": 0,
+          "fat": 1,
+          "protein": 7
+        },
+        {
+          "name": "참나물채소전",
+          "isMain": false,
+          "calorie": 168,
+          "carbohydrate": 34,
+          "sugar": 0,
+          "fiber": 3,
+          "fat": 2,
+          "protein": 6
+        },
+        {
+          "name": "감자채볶음",
+          "isMain": false,
+          "calorie": 82,
+          "carbohydrate": 12,
+          "sugar": 1,
+          "fiber": 0,
+          "fat": 3,
+          "protein": 2
+        },
+        {
+          "name": "김구이",
+          "isMain": false,
+          "calorie": 8,
+          "carbohydrate": 3,
+          "sugar": 0,
+          "fiber": 2,
+          "fat": 0,
+          "protein": 2
+        },
+        {
+          "name": "미나리생채",
+          "isMain": false,
+          "calorie": 27,
+          "carbohydrate": 5,
+          "sugar": 2,
+          "fiber": 1,
+          "fat": 0,
+          "protein": 1
+        },
+        {
+          "name": "배추김치",
+          "isMain": false,
+          "calorie": 21,
+          "carbohydrate": 3,
+          "sugar": 2,
+          "fiber": 2,
+          "fat": 1,
+          "protein": 1
+        },
+        {
+          "name": "식혜",
+          "isMain": false,
+          "calorie": 55,
+          "carbohydrate": 14,
+          "sugar": 0,
+          "fiber": 0,
+          "fat": 0,
+          "protein": 0
+        }
+      ]
+    }
+  ],
+  "updatedAt": "2026-12-07T02:08:39.597Z"
 }
