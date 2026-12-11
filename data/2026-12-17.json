@@ -4,13 +4,13 @@
   "mealTime": "점심",
   "meals": [
     {
-      "name": "계란볶음밥",
+      "name": "황금계란볶음밥",
       "courseName": "A:한식",
-      "setName": "계란볶음밥&간자장소스&깐풍기 ",
-      "photoUrl": "https://img-welmenu.welstory.com/data/manager/recipe/E110/20261217/s20261001184644.png",
+      "setName": "황금계란볶음밥&깐풍기",
+      "photoUrl": "https://img-welmenu.welstory.com/data/manager/recipe/E110/20261217/s20261029170719.jpg",
       "nutrition": [
         {
-          "name": "계란볶음밥",
+          "name": "황금계란볶음밥",
           "isMain": true,
           "calorie": 549,
           "carbohydrate": 100,
@@ -18,16 +18,6 @@
           "fiber": 1,
           "fat": 10,
           "protein": 14
-        },
-        {
-          "name": "간자장소스",
-          "isMain": false,
-          "calorie": 307,
-          "carbohydrate": 28,
-          "sugar": 13,
-          "fiber": 1,
-          "fat": 21,
-          "protein": 4
         },
         {
           "name": "미니짬뽕국",
@@ -210,5 +200,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-10T09:05:28.797Z"
+  "updatedAt": "2026-12-11T10:41:35.040Z"
 }
